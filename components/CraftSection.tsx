@@ -14,6 +14,14 @@ export default function CraftSection() {
           items-start
         "
       >
+
+        <CraftCard
+          video="/videos/craft9.mp4"
+          poster="/images/craft9-poster.jpg"
+          leftText="Metal + SwiftUI"
+          rightText="September 2025"
+        />
+
         <CraftCard
           video="/videos/craft8.mp4"
           poster="/images/craft8-poster.jpg"
