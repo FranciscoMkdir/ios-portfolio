@@ -14,7 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Francisco Garcia",
-  description: "iOS Engineer Portfolio",
+  description:
+    "iOS engineer crafting interfaces that feel alive. A collection of concepts, experiments, and shipped work.",
 };
 
 export default function RootLayout({

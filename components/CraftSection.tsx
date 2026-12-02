@@ -2,7 +2,7 @@ import CraftCard from "./CraftCard";
 
 export default function CraftSection() {
   return (
-    <section className="min-h-screen px-6 md:px-10 lg:px-2 py-0 w-full">
+   <section className="min-h-screen px-4 md:px-6 w-full">
       <div
         className="
           w-full
