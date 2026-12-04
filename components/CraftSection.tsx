@@ -16,6 +16,13 @@ export default function CraftSection() {
       >
 
         <CraftCard
+          video="/videos/craft11.mp4"
+          poster="/images/craft11-poster.jpg"
+          leftText="Metal + Foundation Models"
+          rightText="Dicimber 2026"
+        />
+
+        <CraftCard
           video="/videos/craft10.mp4"
           poster="/images/craft10-poster.jpg"
           leftText="Metal + SwiftUI"
