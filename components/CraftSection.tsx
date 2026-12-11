@@ -16,6 +16,12 @@ export default function CraftSection() {
       >
 
         <CraftCard
+          video="/videos/craft12.mp4"
+          poster="/images/craft12-poster.jpg"
+          href="https://apps.apple.com/us/app/first-try-skate-tricks/id6845016096"
+        />
+
+        <CraftCard
           video="/videos/craft11.mp4"
           poster="/images/craft11-poster.jpg"
           leftText="Metal + Foundation Models"
